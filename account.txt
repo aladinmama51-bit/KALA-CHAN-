@@ -27,7 +27,7 @@
     },
     {
         "domain": ".facebook.com",
-        "expirationDate": 1802549362.923009,
+        "expirationDate": 1803357651.26694,
         "hostOnly": false,
         "httpOnly": true,
         "name": "fr",
@@ -36,11 +36,11 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "14xEAvPmsaJrcFD1b.AWcKBACXX0cT4o6cKs6tVE-rA6AO1SBzBMNeOYEa0G99q_bkxYs.Bq-hFw..AAA.0.0.Bq-hFw.AWcsSz_7vNfIwfaEavRMY74IcP4"
+        "value": "17lJjaPFIHY1CMIvY.AWfYNwj-wR1pIts2idZCc1qgO13eKPq01ozYl_g4iZIwt1Qhxm8.BrBmbS..AAA.0.0.BrBmbS.AWd3E_2XAwSgnsfqSbO-lLtb5ZY"
     },
     {
         "domain": ".facebook.com",
-        "expirationDate": 1826309362.923165,
+        "expirationDate": 1827117651.267153,
         "hostOnly": false,
         "httpOnly": true,
         "name": "xs",
@@ -49,11 +49,11 @@
         "secure": true,
         "session": false,
         "storeId": null,
-        "value": "30%3ApLm4Dkh8ZUvKfg%3A2%3A1794773355%3A-1%3A-1%3A%3AAc2LYUCmS2jcaxkEmuRd6cLgb70rgq0n9rBmGYeLFw"
+        "value": "44%3AQ75nCN5MBxyqMQ%3A2%3A1795581646%3A-1%3A-1%3A%3AAc0srcrgLfuOJ0CjncrFgv147OtGfFLAbgTk0KZd5w"
     },
     {
         "domain": ".facebook.com",
-        "expirationDate": 1826309362.9228,
+        "expirationDate": 1827117651.266665,
         "hostOnly": false,
         "httpOnly": false,
         "name": "c_user",
@@ -74,7 +74,7 @@
         "secure": true,
         "session": true,
         "storeId": null,
-        "value": "C%7B%22t3%22%3A%5B%5D%2C%22utc3%22%3A1794773375614%2C%22v%22%3A1%7D"
+        "value": "C%7B%22t3%22%3A%5B%5D%2C%22utc3%22%3A1795581654236%2C%22v%22%3A1%7D"
     },
     {
         "domain": ".facebook.com",
@@ -91,7 +91,7 @@
     },
     {
         "domain": ".facebook.com",
-        "expirationDate": 1829333359.631391,
+        "expirationDate": 1830141647.934009,
         "hostOnly": false,
         "httpOnly": true,
         "name": "sb",
@@ -104,7 +104,7 @@
     },
     {
         "domain": ".facebook.com",
-        "expirationDate": 1795378174,
+        "expirationDate": 1796186452,
         "hostOnly": false,
         "httpOnly": false,
         "name": "wd",
